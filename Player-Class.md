@@ -33,3 +33,10 @@ Additionally, there are getters for the player name and the player id:
 String p1Name = players[0].getPlayerName();
 int    p1ID   = players[0].getPlayerID();
 ```
+
+Last method is the `findPlayer` method, which returns a Player by ID:
+
+```java
+int wantedPlayerID = 1;
+Player wantedPlayer = Player.findPlayer(wantedPlayerID);
+```
