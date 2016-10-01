@@ -1,6 +1,6 @@
 The dice cup class is dependent of the dice class (or a similar class).
 
-When initialising the dice cup class, the `diceCount` variable has to be set, before instantiation:
+When initialising the dice cup class, the `diceCount` variable has to be set before instantiation:
 
 ```java
 DiceCup.setDiceCount(2);
