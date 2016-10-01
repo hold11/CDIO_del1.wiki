@@ -1,4 +1,4 @@
-The player class not dependant on any other class.
+The player class is not dependent on any other class.
 
 When instantiating a new Player object, a player name has to be specified:
 
@@ -27,7 +27,7 @@ for (Player player : players)
     totalScore += player.getPlayerScore();
 ```
 
-Additionally, there are getters for the player name and the player id:
+Additionally, there are getters for the player name and the player ID:
 
 ```java
 String p1Name = players[0].getPlayerName();
