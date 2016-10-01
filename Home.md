@@ -1,3 +1,3 @@
-This is some of the documentation for CDIO Del1.
+This is some of the documentation for our CDIO Del1 project.
 
-This projekt is a small game. The main goal in the game is for two players to roll two die in a dice cup. The winner is the one player, who gets 40 points first.
+The project is a small game. The main goal of the game is for two players to roll two dice in a dice cup. The winner is the player who gets 40 points first.
